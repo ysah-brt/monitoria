@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    background-color:#E8F4FC;
+
+}
+.titulo{
+    display:flex;
+    gap: 20x;
+    width: 80px;
+    position: relative;
+    justify-content:center ;
+    top: -130px;
+    left: 400px;
+    background-color: transparent;
+
+}
+.mais{
+    color: #2C9664;
+    background-color: transparent;
+}
+.logo{
+    display:flex ;
+    gap: 10px;
+    padding: 50px;
+    background: #F8FBFC;
+    
+}
+.imagem{
+    display: flex;
+    justify-content:center ;
+    width: 70px;
+    position: relative;
+    top:-80px ;
+    left: 300px;
+   background-color: transparent;
+
+}
+.inicio{
+    display: flex;
+    gap: 10px;
+    position: relative;
+    justify-content: center;
+    top: -162px;
+    left: 40px;
+    border: #E8F4FC;
+    cursor: pointer;
+    background-color: transparent;
+}
+.conteudo{
+    display: flex;
+    gap: 10px;
+    position: relative;
+    justify-content: center;
+    top: -190px;
+    left: 140px;
+    border: #E8F4FC;
+    cursor: pointer;
+    background-color: transparent;
+}
+.botao{
+     display: flex;
+    gap: 10px;
+    position: relative;
+    justify-content: center;
+    top: -210px;
+    left: 365px;
+    cursor:pointer;
+    background-color:transparent;
+    
+}
